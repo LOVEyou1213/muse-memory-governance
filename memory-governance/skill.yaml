@@ -1,0 +1,5 @@
+name: "memory_governance"
+title: "Memory Governance"
+description: "Govern long-term memory with a one-line resident index, on-demand topic detail, resident mistake-prevention rules, and weekly GC proposals that never delete without approval."
+category: "Work and knowledge"
+include_in_prompt: true
